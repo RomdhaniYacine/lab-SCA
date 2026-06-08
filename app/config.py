@@ -1,6 +1,6 @@
 import os
 
 class Config:
-    API_KEY = "AKIAIOSFODNN7EXAMPLE"                      # clé fictive AWS
+    API_KEY = os.getenv("API_KEY", "")
     DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///app.db")
-    STRIPE_SECRET = "sk_live_REDACTED_FOR_LAB"   # clé fictive Stripe
+    STRIPE_SECRET = os.getenv("STRIPE_SECRET", "")
