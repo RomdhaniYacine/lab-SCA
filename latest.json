@@ -1,0 +1,17 @@
+{
+ "score": 100,
+ "grade": "A+",
+ "sha": "e53934b43de7eb498827839f47489fe05b405fd7",
+ "head_sha": "e53934b43de7eb498827839f47489fe05b405fd7",
+ "run_id": "30017564066",
+ "generated_at": "2026-07-23T14:49:31.486146+00:00",
+ "jobs": {
+  "semgrep": "success",
+  "gitleaks": "success",
+  "trivy": "success"
+ },
+ "semgrep_findings": [],
+ "trivy_vulnerabilities": [],
+ "gitleaks_leaks": [],
+ "waivers": []
+}
